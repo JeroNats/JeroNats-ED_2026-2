@@ -1,5 +1,3 @@
-# JeroNats-ED_2026-2
-
 # Portafolio de Estructuras de Datos (2026-2)
 
 * **Alumno:** José Jerónimo Hernández Espinosa
@@ -18,3 +16,6 @@
 * **Práctica 6** 
 * **Práctica 7** 
 * **Práctica 8**
+  
+## IMPORTANTE
+Cada práctica tiene su propio código por las variaciones en la reutilización del código.
